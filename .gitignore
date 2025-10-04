@@ -1,0 +1,28 @@
+# Compiled binaries and objects
+*.exe
+*.obj
+*.o
+*.dll
+
+# IDE specific files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+
+# Database configuration with sensitive info
+flightdb.conf
+
+# Windows specific
+vc_redist.x64.exe
+
+# Debug files
+*.pdb
+*.ilk
+*.log
+
+# SQL Server SDK headers (do not include these)
+sql.h
+sqlext.h

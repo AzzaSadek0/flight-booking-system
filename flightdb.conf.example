@@ -1,0 +1,4 @@
+SERVER=your_server_name
+DATABASE=FlightBookingDB
+UID=your_username
+PWD=your_password
